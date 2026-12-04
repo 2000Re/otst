@@ -24,3 +24,4 @@ essay_2026-12-01.md
 essay_2026-12-02.md
 essay_2026-12-03.md
 essay_2026-12-04.md
+essay_2026-12-04_2.md
